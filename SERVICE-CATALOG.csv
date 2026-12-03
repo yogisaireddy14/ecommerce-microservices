@@ -1,0 +1,17 @@
+service,port,route,responsibility
+api-gateway,8080,gateway,Central entry point and route registry
+identity-service,8081,identity,Authentication, roles and permissions
+customer-service,8082,customer,Customer profiles and addresses
+catalog-service,8083,catalog,Product catalog and product details
+pricing-service,8084,pricing,Pricing, tax and discounts
+cart-service,8085,cart,Shopping cart and validation
+order-service,8086,orders,Order orchestration and lifecycle
+inventory-service,8087,inventory,Stock levels and reservations
+payment-service,8088,payments,Payment authorization and refunds
+shipping-service,8089,shipping,Shipment creation and tracking
+notification-service,8090,notification,Email and SMS notification simulation
+promotion-service,8091,promotion,Coupons and promotional rules
+review-service,8092,review,Product ratings and customer reviews
+recommendation-service,8093,recommendation,Personalized product recommendations
+search-service,8094,search,Product and order search
+returns-service,8095,returns,Returns, exchanges and refund requests
